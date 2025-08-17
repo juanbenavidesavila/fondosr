@@ -1,0 +1,10 @@
+{
+    "name": "fondos regionaless",
+    "icons": [
+      {
+        "src": "static/chile.png",
+        "type": "image/png",
+        "sizes": "512x512"
+      }
+    ]
+  }
